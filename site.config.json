@@ -1,0 +1,4 @@
+{
+  "_help": "Public address of the site (keep the trailing slash). Used for sitemap.xml, robots.txt, canonical and Open Graph links.",
+  "siteUrl": "https://macusenkodinis-cmd.github.io/"
+}

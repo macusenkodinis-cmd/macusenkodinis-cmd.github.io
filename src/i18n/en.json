@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "title": "Denys Machushenko — Independent Web Designer",
+    "description": "Denys Machushenko, independent web designer: websites from the first idea to launch — design, development and animation."
+  },
+  "nav": {
+    "work": "Work",
+    "about": "About",
+    "services": "Services",
+    "journey": "Journey",
+    "goals": "Goals",
+    "road": "$10K",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content"
+  },
+  "preloader": { "label": "Portfolio — loading" },
+  "hero": {
+    "role": "Independent Web Designer",
+    "tagline": "I make websites people want to explore, not just close.",
+    "discipline": "Web design. Development. From first idea to launch.",
+    "edition": "Portfolio — 2026",
+    "issue": "Issue 01",
+    "based": "Based in Europe",
+    "available": "Available worldwide",
+    "cta": "Let's talk",
+    "scroll": "Scroll to explore",
+    "photoNote": "Your photo goes here"
+  },
+  "about": {
+    "eyebrow": "About me",
+    "title": "There's a person behind this site",
+    "approach": "My approach",
+    "principles": "My principles",
+    "photo": "Photo"
+  },
+  "works": {
+    "eyebrow": "Selected works",
+    "title": "Selected Works",
+    "intro": "Websites taken from the first sketch to the final pixel. Real screens, real projects.",
+    "task": "Task",
+    "solution": "What was built",
+    "tech": "Technologies",
+    "status": "Status",
+    "link": "Website",
+    "visit": "Visit website",
+    "noLink": "Not public yet",
+    "desktop": "Desktop",
+    "mobile": "Mobile",
+    "before": "Before",
+    "after": "After",
+    "drag": "Drag to compare",
+    "view": "View",
+    "prev": "Previous screen",
+    "next": "Next screen",
+    "statuses": {
+      "live": "Live",
+      "launch": "Final launch stage",
+      "prototype": "Working prototype",
+      "concept": "Concept",
+      "development": "In development"
+    }
+  },
+  "services": {
+    "eyebrow": "What I do",
+    "title": "Services",
+    "lead": "I'm open to new projects and happy to take on tasks of different sizes.",
+    "cta": "Discuss this"
+  },
+  "journey": {
+    "eyebrow": "Timeline",
+    "title": "My Journey",
+    "next": "Next chapter — in progress",
+    "types": {
+      "start": "Start",
+      "project": "Project",
+      "skill": "Skill",
+      "achievement": "Achievement",
+      "milestone": "Milestone"
+    }
+  },
+  "goals": {
+    "eyebrow": "What's next",
+    "title": "My Goals",
+    "now": "Now",
+    "next": "Next",
+    "later": "Later",
+    "done": "Done"
+  },
+  "road": {
+    "eyebrow": "A public challenge",
+    "title": "Road to",
+    "headline": "One goal. One year.",
+    "story": [
+      "I set myself a goal: earn my first $10,000 in one year — only from building websites.",
+      "Maybe that's ambitious for someone who's just starting out. That's exactly why I want to try.",
+      "I made this journey public. A goal you keep to yourself is easy to postpone or forget. When other people can watch your progress, there's extra motivation to keep going.",
+      "Here I'll show my real progress, update the amount I've earned and share the results."
+    ],
+    "notDonation": "This isn't a fundraiser. It's my personal experiment, a professional challenge and a chance to see what I can achieve in a year.",
+    "closing": "Let's see how far I can go.",
+    "goal": "Goal",
+    "saved": "Earned",
+    "progress": "Progress",
+    "remaining": "Remaining",
+    "updated": "Last update",
+    "note": "Total income from building websites — not a bank balance. Updated manually.",
+    "log": "Income log",
+    "rate": "rate"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "line1": "Let's create",
+    "line2": "something",
+    "line3": "interesting.",
+    "lead": "Got an idea, a business or a website you've been meaning to change? Tell me about it.",
+    "lead2": "I like meeting new people, talking projects through and finding solutions together.",
+    "open": "Open to new projects and collaboration",
+    "discuss": "Discuss a project",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "email": "Email",
+    "languages": "Languages",
+    "languagesValue": "Ukrainian, Russian · Polish — conversational",
+    "top": "Back to top",
+    "rights": "All rights reserved."
+  },
+  "lang": { "label": "Language" }
+}

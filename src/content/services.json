@@ -1,0 +1,95 @@
+{
+  "_help": "Services. Each = title, text (en / uk / ru / pl) and tags. The count in the heading updates automatically. No prices here on purpose.",
+  "services": [
+    {
+      "title": { "en": "Websites from scratch", "uk": "Сайти з нуля", "ru": "Сайты с нуля", "pl": "Strony od zera" },
+      "text": {
+        "en": "From an empty page to a finished site: structure, visual concept, design, development and launch.",
+        "uk": "Від порожньої сторінки до готового сайту: структура, візуальна концепція, дизайн, розробка й запуск.",
+        "ru": "От пустой страницы до готового сайта: структура, визуальная концепция, дизайн, разработка и запуск.",
+        "pl": "Od pustej strony do gotowej witryny: struktura, koncepcja wizualna, design, development i start."
+      },
+      "tags": ["Structure", "Design", "Development", "Launch"]
+    },
+    {
+      "title": { "en": "Redesign of existing sites", "uk": "Редизайн сайтів", "ru": "Редизайн сайтов", "pl": "Redesign stron" },
+      "text": {
+        "en": "When a site looks outdated or gets in the way, I rethink it and rebuild it so it looks and works the way it should today.",
+        "uk": "Коли сайт виглядає застарілим або заважає, я переосмислюю його й перебудовую так, щоб він виглядав і працював по-сучасному.",
+        "ru": "Когда сайт выглядит устаревшим или мешает, я переосмысливаю его и пересобираю так, чтобы он выглядел и работал по-современному.",
+        "pl": "Gdy strona wygląda na przestarzałą albo przeszkadza, przemyślam ją od nowa i przebudowuję tak, by wyglądała i działała na dzisiejszym poziomie."
+      },
+      "tags": ["Audit", "UX", "Visual", "Rebuild"]
+    },
+    {
+      "title": { "en": "Landing pages", "uk": "Лендинги", "ru": "Лендинги", "pl": "Landing page" },
+      "text": {
+        "en": "One page, one goal. A landing page that tells the story clearly and leads straight to getting in touch.",
+        "uk": "Одна сторінка — одна ціль. Лендинг, який чітко розповідає історію і веде прямо до звернення.",
+        "ru": "Одна страница — одна цель. Лендинг, который чётко рассказывает историю и ведёт прямо к обращению.",
+        "pl": "Jedna strona, jeden cel. Landing, który jasno opowiada historię i prowadzi prosto do kontaktu."
+      },
+      "tags": ["One page", "Story", "Contact form"]
+    },
+    {
+      "title": { "en": "Corporate websites", "uk": "Корпоративні сайти", "ru": "Корпоративные сайты", "pl": "Strony firmowe" },
+      "text": {
+        "en": "A site that shows a company as it is: what it does, what it makes and why people can trust it.",
+        "uk": "Сайт, який показує компанію такою, як вона є: чим займається, що виробляє і чому їй можна довіряти.",
+        "ru": "Сайт, который показывает компанию такой, какая она есть: чем занимается, что производит и почему ей можно доверять.",
+        "pl": "Strona, która pokazuje firmę taką, jaka jest: czym się zajmuje, co wytwarza i dlaczego można jej zaufać."
+      },
+      "tags": ["Structure", "Catalogue", "Multilingual"]
+    },
+    {
+      "title": { "en": "Online stores", "uk": "Інтернет-магазини", "ru": "Интернет-магазины", "pl": "Sklepy internetowe" },
+      "text": {
+        "en": "Catalogue, product pages, filters and a clear path from browsing to ordering.",
+        "uk": "Каталог, сторінки товарів, фільтри і зрозумілий шлях від перегляду до замовлення.",
+        "ru": "Каталог, страницы товаров, фильтры и понятный путь от просмотра до заказа.",
+        "pl": "Katalog, karty produktów, filtry i jasna droga od przeglądania do zamówienia."
+      },
+      "tags": ["Catalogue", "Product pages", "Filters"]
+    },
+    {
+      "title": { "en": "Personal sites & portfolios", "uk": "Персональні сайти й портфоліо", "ru": "Персональные сайты и портфолио", "pl": "Strony osobiste i portfolio" },
+      "text": {
+        "en": "A site about a person — like this one. Character, story and work, shown the way they deserve.",
+        "uk": "Сайт про людину — як цей. Характер, історія і роботи, показані так, як вони того варті.",
+        "ru": "Сайт о человеке — как этот. Характер, история и работы, показанные так, как они того заслуживают.",
+        "pl": "Strona o człowieku — taka jak ta. Charakter, historia i prace pokazane tak, jak na to zasługują."
+      },
+      "tags": ["Personal brand", "Portfolio", "Editorial"]
+    },
+    {
+      "title": { "en": "Mobile adaptation", "uk": "Адаптація під мобільні", "ru": "Адаптация под мобильные", "pl": "Wersje mobilne" },
+      "text": {
+        "en": "A site has to work on a phone just as well as on a big screen. I adapt layouts, images and navigation for every size.",
+        "uk": "Сайт має працювати на телефоні так само добре, як на великому екрані. Я адаптую макет, зображення й навігацію під кожен розмір.",
+        "ru": "Сайт должен работать на телефоне так же хорошо, как на большом экране. Я адаптирую макет, изображения и навигацию под каждый размер.",
+        "pl": "Strona musi działać na telefonie tak samo dobrze jak na dużym ekranie. Dopasowuję układ, zdjęcia i nawigację do każdego rozmiaru."
+      },
+      "tags": ["Mobile", "Tablet", "Desktop"]
+    },
+    {
+      "title": { "en": "Animation & interaction", "uk": "Анімації та інтерактив", "ru": "Анимации и интерактив", "pl": "Animacje i interakcje" },
+      "text": {
+        "en": "Scroll scenes, reveals, hover effects and small details that make people want to stay on the page.",
+        "uk": "Сцени на скролі, появи, ефекти при наведенні й дрібні деталі, через які на сторінці хочеться залишитися.",
+        "ru": "Сцены на скролле, появления, эффекты при наведении и мелкие детали, из-за которых на странице хочется остаться.",
+        "pl": "Sceny przy przewijaniu, efekty pojawiania się, hover i drobne detale, przez które chce się zostać na stronie."
+      },
+      "tags": ["GSAP", "Scroll", "Micro-interactions"]
+    },
+    {
+      "title": { "en": "Launch & support", "uk": "Публікація та супровід", "ru": "Публикация и сопровождение", "pl": "Publikacja i wsparcie" },
+      "text": {
+        "en": "Domain, hosting, publishing and help after launch — so the site keeps working once it's live.",
+        "uk": "Домен, хостинг, публікація і допомога після запуску — щоб сайт працював і після релізу.",
+        "ru": "Домен, хостинг, публикация и помощь после запуска — чтобы сайт работал и после релиза.",
+        "pl": "Domena, hosting, publikacja i pomoc po starcie — żeby strona działała także po premierze."
+      },
+      "tags": ["Domain", "Hosting", "Updates"]
+    }
+  ]
+}

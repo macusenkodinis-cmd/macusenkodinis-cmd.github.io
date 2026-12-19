@@ -1,0 +1,72 @@
+{
+  "_help": "My Goals. horizon: now | next | later. done: true crosses a goal out and marks it as done.",
+  "manifesto": {
+    "en": "This is just the beginning.",
+    "uk": "Це лише початок.",
+    "ru": "Это только начало.",
+    "pl": "To dopiero początek."
+  },
+  "manifestoText": {
+    "en": "I'm only starting to build my career. I don't have a five-year plan, and I don't know where I'll be in a few years. But I know for sure I don't want to stop where I am.",
+    "uk": "Я тільки починаю будувати свою кар'єру. У мене немає плану, розписаного на п'ять років, і я не знаю, де опинюся через кілька років. Але точно знаю: зупинятися на досягнутому не хочу.",
+    "ru": "Я только начинаю строить свою карьеру. У меня нет плана, расписанного на пять лет вперёд, и я не знаю, где окажусь через несколько лет. Но точно знаю: останавливаться на достигнутом не хочу.",
+    "pl": "Dopiero zaczynam budować swoją karierę. Nie mam planu rozpisanego na pięć lat i nie wiem, gdzie będę za kilka lat. Ale wiem na pewno, że nie chcę stać w miejscu."
+  },
+  "goals": [
+    {
+      "horizon": "now",
+      "done": false,
+      "title": { "en": "Launch VELTEX", "uk": "Запустити VELTEX", "ru": "Запустить VELTEX", "pl": "Uruchomić VELTEX" },
+      "text": {
+        "en": "Finish moving the site and bring my first commercial project to a full launch.",
+        "uk": "Завершити перенесення сайту й довести перший комерційний проєкт до повного запуску.",
+        "ru": "Завершить перенос сайта и довести первый коммерческий проект до полного запуска.",
+        "pl": "Dokończyć przenosiny strony i doprowadzić pierwszy projekt komercyjny do pełnego startu."
+      }
+    },
+    {
+      "horizon": "now",
+      "done": false,
+      "title": { "en": "$10,000 in a year", "uk": "$10 000 за рік", "ru": "$10 000 за год", "pl": "10 000 $ w rok" },
+      "text": {
+        "en": "Earn my first $10,000 only from building websites — the progress is public below.",
+        "uk": "Заробити перші $10 000 лише на створенні сайтів — прогрес публічний, нижче.",
+        "ru": "Заработать первые $10 000 только на создании сайтов — прогресс публичный, ниже.",
+        "pl": "Zarobić pierwsze 10 000 $ wyłącznie na tworzeniu stron — postęp jest publiczny, poniżej."
+      }
+    },
+    {
+      "horizon": "next",
+      "done": false,
+      "title": { "en": "Bigger projects", "uk": "Масштабніші проєкти", "ru": "Более масштабные проекты", "pl": "Większe projekty" },
+      "text": {
+        "en": "Work on larger, more complex projects.",
+        "uk": "Працювати над більшими й складнішими проєктами.",
+        "ru": "Работать над более крупными и сложными проектами.",
+        "pl": "Pracować przy większych i bardziej złożonych projektach."
+      }
+    },
+    {
+      "horizon": "next",
+      "done": false,
+      "title": { "en": "New skills", "uk": "Нові навички", "ru": "Новые навыки", "pl": "Nowe umiejętności" },
+      "text": {
+        "en": "Keep developing my skills and expanding what I can do.",
+        "uk": "Розвивати навички й розширювати свої можливості.",
+        "ru": "Развивать навыки и расширять свои возможности.",
+        "pl": "Rozwijać umiejętności i poszerzać swoje możliwości."
+      }
+    },
+    {
+      "horizon": "later",
+      "done": false,
+      "title": { "en": "Keep moving", "uk": "Рухатися далі", "ru": "Двигаться дальше", "pl": "Iść dalej" },
+      "text": {
+        "en": "Step by step, further — open to new people, collaboration and interesting tasks.",
+        "uk": "Крок за кроком далі — відкритий до нових знайомств, співпраці й цікавих задач.",
+        "ru": "Шаг за шагом дальше — открыт к новым знакомствам, сотрудничеству и интересным задачам.",
+        "pl": "Krok po kroku dalej — otwarty na nowych ludzi, współpracę i ciekawe zadania."
+      }
+    }
+  ]
+}

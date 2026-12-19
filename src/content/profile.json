@@ -1,0 +1,19 @@
+{
+  "_help": "Name, photo and contacts. Text in [square brackets] is a placeholder and is shown with a dashed underline until you replace it. Instagram: put the full link into 'url' (https://instagram.com/...) and the name to show into 'handle'.",
+  "firstName": "Denys",
+  "lastName": "Machushenko",
+  "heroWord": "MACHUSHENKO",
+  "initials": "DM",
+  "portrait": "images/hero-portrait.webp",
+  "portraitAlt": {
+    "en": "Denys Machushenko, web designer",
+    "uk": "Денис Мачушенко, веб-дизайнер",
+    "ru": "Денис Мачушенко, веб-дизайнер",
+    "pl": "Denys Machushenko, web designer"
+  },
+  "contacts": {
+    "telegram": "Machushenko",
+    "email": "[your@email.com]",
+    "instagram": { "handle": "@machushenko_", "url": "https://www.instagram.com/machushenko_/" }
+  }
+}

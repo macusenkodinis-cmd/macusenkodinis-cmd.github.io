@@ -1,0 +1,82 @@
+{
+  "_help": "My Journey. Add a new stage = add an object to the end of 'milestones'. 'date' is the big label on the left: a year (\"2027\") or a word in every language. type: start | project | skill | achievement | milestone.",
+  "milestones": [
+    {
+      "date": { "en": "Lyceum", "uk": "Ліцей", "ru": "Лицей", "pl": "Liceum" },
+      "type": "start",
+      "title": { "en": "Four years at a military lyceum", "uk": "Чотири роки у військовому ліцеї", "ru": "Четыре года в военном лицее", "pl": "Cztery lata w liceum wojskowym" },
+      "text": {
+        "en": "Discipline, independence, responsibility. By 15 I was used to relying on myself.",
+        "uk": "Дисципліна, самостійність, відповідальність. Уже в 15 я звик розраховувати на себе.",
+        "ru": "Дисциплина, самостоятельность, ответственность. Уже в 15 я привык рассчитывать на себя.",
+        "pl": "Dyscyplina, samodzielność, odpowiedzialność. Już jako piętnastolatek przywykłem liczyć na siebie."
+      }
+    },
+    {
+      "date": { "en": "Poland", "uk": "Польща", "ru": "Польша", "pl": "Polska" },
+      "type": "milestone",
+      "title": { "en": "From Kyiv to Poland", "uk": "З Києва до Польщі", "ru": "Из Киева в Польшу", "pl": "Z Kijowa do Polski" },
+      "text": {
+        "en": "For about three years now I've been living in Poland.",
+        "uk": "Уже близько трьох років я живу в Польщі.",
+        "ru": "Уже около трёх лет я живу в Польше.",
+        "pl": "Od około trzech lat mieszkam w Polsce."
+      }
+    },
+    {
+      "date": { "en": "Spark", "uk": "Іскра", "ru": "Искра", "pl": "Iskra" },
+      "type": "milestone",
+      "title": { "en": "Websites in my feed", "uk": "Сайти у стрічці", "ru": "Сайты в ленте", "pl": "Strony w moim feedzie" },
+      "text": {
+        "en": "TikTok and Instagram videos about unusual websites and animations got me hooked on web design.",
+        "uk": "Відео в TikTok та Instagram про незвичні сайти й анімації зачепили мене веб-дизайном.",
+        "ru": "Ролики в TikTok и Instagram о необычных сайтах и анимациях зацепили меня веб-дизайном.",
+        "pl": "Filmiki na TikToku i Instagramie o nietypowych stronach i animacjach wciągnęły mnie w web design."
+      }
+    },
+    {
+      "date": { "en": "Enigma", "uk": "Enigma", "ru": "Enigma", "pl": "Enigma" },
+      "type": "project",
+      "title": { "en": "The first real task", "uk": "Перше реальне завдання", "ru": "Первая реальная задача", "pl": "Pierwsze prawdziwe zadanie" },
+      "text": {
+        "en": "At Enigma Partner I took on a website for the company — barely knowing how development works.",
+        "uk": "В Enigma Partner я взявся за сайт для компанії, майже не розуміючи, як влаштована розробка.",
+        "ru": "В Enigma Partner я взялся за сайт для компании, почти не понимая, как устроена разработка.",
+        "pl": "W Enigma Partner wziąłem się za stronę dla firmy, prawie nie wiedząc, jak działa tworzenie stron."
+      }
+    },
+    {
+      "date": { "en": "Learning", "uk": "Навчання", "ru": "Учёба", "pl": "Nauka" },
+      "type": "skill",
+      "title": { "en": "Learning by doing", "uk": "Вчуся на практиці", "ru": "Учусь на практике", "pl": "Nauka przez praktykę" },
+      "text": {
+        "en": "Tutorials, development materials, experiments with design and modern tools. What felt too hard became part of the job.",
+        "uk": "Навчальні відео, матеріали з розробки, експерименти з дизайном і сучасними інструментами. Те, що здавалося надто складним, стало частиною роботи.",
+        "ru": "Обучающие видео, материалы по разработке, эксперименты с дизайном и современными инструментами. То, что казалось слишком сложным, стало частью работы.",
+        "pl": "Filmy instruktażowe, materiały o tworzeniu stron, eksperymenty z designem i nowoczesnymi narzędziami. To, co wydawało się za trudne, stało się częścią pracy."
+      }
+    },
+    {
+      "date": { "en": "VELTEX", "uk": "VELTEX", "ru": "VELTEX", "pl": "VELTEX" },
+      "type": "project",
+      "title": { "en": "First commercial project", "uk": "Перший комерційний проєкт", "ru": "Первый коммерческий проект", "pl": "Pierwszy projekt komercyjny" },
+      "text": {
+        "en": "The full cycle on my own: structure, concept, design, development, launch prep. Now in the final launch stage.",
+        "uk": "Увесь цикл самостійно: структура, концепція, дизайн, розробка, підготовка до запуску. Зараз — етап остаточного запуску.",
+        "ru": "Весь цикл самостоятельно: структура, концепция, дизайн, разработка, подготовка к запуску. Сейчас — этап окончательного запуска.",
+        "pl": "Cały cykl samodzielnie: struktura, koncepcja, design, development, przygotowanie do startu. Teraz — etap ostatecznego startu."
+      }
+    },
+    {
+      "date": { "en": "$10K", "uk": "$10K", "ru": "$10K", "pl": "$10K" },
+      "type": "milestone",
+      "title": { "en": "Road to $10,000", "uk": "Шлях до $10 000", "ru": "Путь к $10 000", "pl": "Droga do 10 000 $" },
+      "text": {
+        "en": "One goal, one year: my first $10,000 earned only from building websites. Progress is public.",
+        "uk": "Одна ціль, один рік: перші $10 000, зароблені лише на сайтах. Прогрес — публічний.",
+        "ru": "Одна цель, один год: первые $10 000, заработанные только на сайтах. Прогресс — публичный.",
+        "pl": "Jeden cel, jeden rok: pierwsze 10 000 $ zarobione wyłącznie na stronach. Postęp jest publiczny."
+      }
+    }
+  ]
+}

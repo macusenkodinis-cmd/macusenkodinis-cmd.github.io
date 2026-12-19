@@ -1,0 +1,118 @@
+{
+  "_help": "About Me. Texts: en / uk / ru / pl. interview = the story as questions and answers; quote + approach = 'My approach'; principles = numbered principles. photos: put files into public/images/ and set the path; empty \"src\" shows an empty frame.",
+  "lead": {
+    "en": "My name is Denys Machushenko. I'm 19. I'm from Kyiv, Ukraine, and I've been living in Poland for about three years.",
+    "uk": "Мене звати Денис Мачушенко. Мені 19. Я з Києва, а вже близько трьох років живу в Польщі.",
+    "ru": "Меня зовут Денис Мачушенко. Мне 19. Я из Киева и уже около трёх лет живу в Польше.",
+    "pl": "Nazywam się Denys Machushenko. Mam 19 lat. Pochodzę z Kijowa, a od około trzech lat mieszkam w Polsce."
+  },
+  "quote": {
+    "en": "First understand. Then create.",
+    "uk": "Спершу зрозуміти. Потім створювати.",
+    "ru": "Сначала понять. Потом создавать.",
+    "pl": "Najpierw zrozumieć. Potem tworzyć."
+  },
+  "approach": [
+    {
+      "en": "I don't think every website should look the same — or match only my taste. It all starts with a conversation: what the client wants, what the site has to do and how they picture the result.",
+      "uk": "Я не вважаю, що всі сайти мають бути однаковими або відповідати лише моєму смаку. Усе починається з розмови: що клієнт хоче отримати, які задачі має вирішувати сайт і яким він бачить результат.",
+      "ru": "Я не считаю, что все сайты должны быть одинаковыми или соответствовать только моему вкусу. Всё начинается с разговора: что клиент хочет получить, какие задачи должен решать сайт и каким он видит результат.",
+      "pl": "Nie uważam, że każda strona ma wyglądać tak samo albo odpowiadać tylko mojemu gustowi. Wszystko zaczyna się od rozmowy: czego klient potrzebuje, jakie zadania ma spełniać strona i jak wyobraża sobie efekt."
+    },
+    {
+      "en": "If a project calls for unusual design, complex animation and a wow effect — I'm in. If a business needs a simple, clear, functional site — then that's exactly what it should be. I like finding the balance between the visuals and real value for the client.",
+      "uk": "Якщо проєкт потребує незвичного дизайну, складних анімацій і вау-ефекту — мені цікаво це зробити. Якщо бізнесу потрібен простий, зрозумілий і функціональний сайт — значить, саме таким він і має бути. Мені подобається знаходити баланс між візуалом і реальною користю для клієнта.",
+      "ru": "Если проекту нужен необычный дизайн, сложные анимации и вау-эффект — мне интересно это сделать. Если бизнесу нужен простой, понятный и функциональный сайт — значит, именно таким он и должен быть. Мне нравится находить баланс между визуалом и реальной пользой для клиента.",
+      "pl": "Jeśli projekt wymaga nietypowego designu, złożonych animacji i efektu wow — chętnie się tego podejmę. Jeśli firma potrzebuje prostej, czytelnej i funkcjonalnej strony — to właśnie taka powinna być. Lubię szukać równowagi między warstwą wizualną a realną korzyścią dla klienta."
+    }
+  ],
+  "photos": [
+    { "src": "images/about-1.webp", "caption": { "en": "Denys Machushenko", "uk": "Денис Мачушенко", "ru": "Денис Мачушенко", "pl": "Denys Machushenko" } },
+    { "src": "images/about-2.webp", "caption": { "en": "Away from the screen", "uk": "Подалі від екрана", "ru": "Вдали от экрана", "pl": "Z dala od ekranu" } }
+  ],
+  "interview": [
+    {
+      "q": { "en": "Where does the discipline come from?", "uk": "Звідки дисципліна?", "ru": "Откуда дисциплина?", "pl": "Skąd ta dyscyplina?" },
+      "a": {
+        "en": "I spent four years at a military lyceum. That's where I learned what discipline, independence and responsibility really mean. By 15 I was used to relying on myself.",
+        "uk": "Чотири роки я провів у військовому ліцеї. Саме там зрозумів, що таке дисципліна, самостійність і відповідальність. Уже в 15 я звик розраховувати на себе.",
+        "ru": "Четыре года я провёл в военном лицее. Именно там понял, что такое дисциплина, самостоятельность и ответственность. Уже в 15 я привык рассчитывать на себя.",
+        "pl": "Cztery lata spędziłem w liceum wojskowym. Tam zrozumiałem, czym są dyscyplina, samodzielność i odpowiedzialność. Już jako piętnastolatek przywykłem, że mogę liczyć na siebie."
+      }
+    },
+    {
+      "q": { "en": "How did it start?", "uk": "Як усе почалося?", "ru": "С чего всё началось?", "pl": "Jak to się zaczęło?" },
+      "a": {
+        "en": "Pretty unexpectedly — with ordinary TikTok and Instagram videos. I was hooked by unusual websites, animations and visual effects, and by how interesting even the simplest business can look online.",
+        "uk": "Доволі несподівано — зі звичайних відео в TikTok та Instagram. Мене чіпляли незвичні сайти, анімації, візуальні ефекти й те, наскільки цікаво можна показати в інтернеті навіть найпростіший бізнес.",
+        "ru": "Довольно неожиданно — с обычных роликов в TikTok и Instagram. Меня цепляли необычные сайты, анимации, визуальные эффекты и то, насколько интересно можно показать в интернете даже самый простой бизнес.",
+        "pl": "Dość niespodziewanie — od zwykłych filmików na TikToku i Instagramie. Wciągały mnie nietypowe strony, animacje, efekty wizualne i to, jak ciekawie można pokazać w sieci nawet najprostszy biznes."
+      }
+    },
+    {
+      "q": { "en": "The first real challenge?", "uk": "Перше справжнє завдання?", "ru": "Первая настоящая задача?", "pl": "Pierwsze prawdziwe zadanie?" },
+      "a": {
+        "en": "At Enigma Partner I ran into a real task: building a website for the company. Back then I barely understood how development works. A lot didn't work, errors kept popping up, and things that looked simple took forever. So I started teaching myself — tutorials, development materials, experiments with design and modern tools. Bit by bit, what used to feel too hard became part of my work.",
+        "uk": "Працюючи в Enigma Partner, я отримав реальне завдання — зробити сайт для компанії. Тоді я майже не розумів, як влаштована розробка. Багато чого не виходило, з'являлися помилки, а прості на вигляд речі забирали купу часу. Я почав учитися сам: навчальні відео, матеріали з розробки, експерименти з дизайном і сучасними інструментами. Поступово те, що здавалося надто складним, стало частиною моєї роботи.",
+        "ru": "Работая в Enigma Partner, я столкнулся с реальной задачей — сделать сайт для компании. Тогда я почти не понимал, как устроена разработка. Многое не получалось, возникали ошибки, а простые на первый взгляд вещи отнимали уйму времени. Я начал учиться сам: обучающие видео, материалы по разработке, эксперименты с дизайном и современными инструментами. Постепенно то, что казалось слишком сложным, стало частью моей работы.",
+        "pl": "W Enigma Partner dostałem prawdziwe zadanie — stronę dla firmy. Wtedy prawie nie rozumiałem, jak działa tworzenie stron. Wiele rzeczy nie wychodziło, pojawiały się błędy, a pozornie proste sprawy zajmowały mnóstwo czasu. Zacząłem uczyć się sam: filmy instruktażowe, materiały o tworzeniu stron, eksperymenty z designem i nowoczesnymi narzędziami. Z czasem to, co wydawało się zbyt trudne, stało się częścią mojej pracy."
+      }
+    },
+    {
+      "q": { "en": "Your first commercial project?", "uk": "Перший комерційний проєкт?", "ru": "Первый коммерческий проект?", "pl": "Pierwszy projekt komercyjny?" },
+      "a": {
+        "en": "VELTEX. I handled the whole process myself: site structure, visual concept, design, development and getting it ready for launch. Right now it's in the final launch stage — I'm waiting for access to the old hosting to finish moving the site. For me VELTEX isn't just another portfolio piece. It's my first real step as a web designer.",
+        "uk": "VELTEX. За весь процес відповідав я сам: структура сайту, візуальна концепція, дизайн, розробка й підготовка до публікації. Зараз проєкт на етапі остаточного запуску — чекаю доступу до старого хостингу, щоб завершити перенесення сайту. Для мене VELTEX — не просто ще одна робота в портфоліо. Це мій перший реальний крок як веб-дизайнера.",
+        "ru": "VELTEX. Я сам отвечал за весь процесс: структуру сайта, визуальную концепцию, дизайн, разработку и подготовку к публикации. Сейчас проект на этапе окончательного запуска — жду доступ к старому хостингу, чтобы завершить перенос сайта. Для меня VELTEX — не просто очередная работа в портфолио. Это мой первый реальный шаг как веб-дизайнера.",
+        "pl": "VELTEX. Za cały proces odpowiadałem sam: strukturę strony, koncepcję wizualną, design, development i przygotowanie do publikacji. Teraz projekt jest na etapie ostatecznego startu — czekam na dostęp do starego hostingu, żeby dokończyć przenosiny strony. Dla mnie VELTEX to nie kolejna pozycja w portfolio. To mój pierwszy prawdziwy krok jako web designera."
+      }
+    },
+    {
+      "q": { "en": "And now?", "uk": "А що зараз?", "ru": "А что сейчас?", "pl": "A teraz?" },
+      "a": {
+        "en": "Today I build websites end to end — from the first idea and visual concept to a finished, published project. I'm at the start of my career and I'm not pretending to have ten years of experience. I like growing, trying new things and getting better with every project.",
+        "uk": "Сьогодні я створюю сайти під ключ — від першої ідеї та візуальної концепції до готового опублікованого проєкту. Я на початку свого шляху й не вдаю людину з десятирічним досвідом. Мені цікаво розвиватися, пробувати нове і з кожним проєктом ставати кращим.",
+        "ru": "Сегодня я делаю сайты под ключ — от первой идеи и визуальной концепции до готового опубликованного проекта. Я в начале своего пути и не пытаюсь казаться человеком с десятилетним опытом. Мне интересно развиваться, пробовать новое и с каждым проектом становиться лучше.",
+        "pl": "Dziś tworzę strony kompleksowo — od pierwszego pomysłu i koncepcji wizualnej do gotowego, opublikowanego projektu. Jestem na początku drogi i nie udaję kogoś z dziesięcioletnim doświadczeniem. Lubię się rozwijać, próbować nowych rzeczy i z każdym projektem być lepszym."
+      }
+    }
+  ],
+  "principles": [
+    {
+      "title": { "en": "Discipline", "uk": "Дисципліна", "ru": "Дисциплина", "pl": "Dyscyplina" },
+      "text": {
+        "en": "Don't wait for inspiration — work towards the result. Discipline is what stayed with me after four years at a military lyceum.",
+        "uk": "Не чекати натхнення, а працювати на результат. Дисципліна — те, що залишилося зі мною після чотирьох років у військовому ліцеї.",
+        "ru": "Не ждать вдохновения, а работать на результат. Дисциплина — то, что осталось со мной после четырёх лет в военном лицее.",
+        "pl": "Nie czekać na natchnienie, tylko pracować na wynik. Dyscyplina została ze mną po czterech latach w liceum wojskowym."
+      }
+    },
+    {
+      "title": { "en": "Drive", "uk": "Прагнення", "ru": "Стремление", "pl": "Ambicja" },
+      "text": {
+        "en": "Every new project is a chance to do something I couldn't do before. I want to keep pushing what I'm capable of.",
+        "uk": "Кожен новий проєкт — можливість зробити те, чого я раніше не вмів. Мені цікаво постійно розширювати свої можливості.",
+        "ru": "Каждый новый проект — возможность сделать то, чего я раньше не умел. Мне интересно постоянно расширять свои возможности.",
+        "pl": "Każdy nowy projekt to szansa, by zrobić coś, czego wcześniej nie umiałem. Chcę ciągle poszerzać swoje możliwości."
+      }
+    },
+    {
+      "title": { "en": "Communication", "uk": "Комунікація", "ru": "Коммуникация", "pl": "Komunikacja" },
+      "text": {
+        "en": "There's a person behind every project. I want to hear the client, understand what they want and keep the conversation open.",
+        "uk": "За кожним проєктом стоїть людина. Для мене важливо чути клієнта, розуміти його побажання й підтримувати відкритий діалог.",
+        "ru": "За каждым проектом стоит человек. Для меня важно слышать клиента, понимать его пожелания и поддерживать открытый диалог.",
+        "pl": "Za każdym projektem stoi człowiek. Ważne jest dla mnie, by słyszeć klienta, rozumieć jego oczekiwania i prowadzić otwarty dialog."
+      }
+    },
+    {
+      "title": { "en": "Simplicity", "uk": "Простота", "ru": "Простота", "pl": "Prostota" },
+      "text": {
+        "en": "Complex doesn't always mean better. A good website should be clear, easy to use and visually thought through.",
+        "uk": "Складне не завжди означає краще. Хороший сайт має бути зрозумілим, зручним і продуманим візуально.",
+        "ru": "Сложное не всегда значит лучшее. Хороший сайт должен быть понятным, удобным и продуманным визуально.",
+        "pl": "Skomplikowane nie zawsze znaczy lepsze. Dobra strona powinna być zrozumiała, wygodna i przemyślana wizualnie."
+      }
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+@import '@fontsource/bebas-neue/400.css';
+/* Bebas Neue has no Cyrillic — Oswald steps in only for Cyrillic glyphs (Ukrainian headings) */
+@import '@fontsource/oswald/500.css';
+@import '@fontsource-variable/manrope/index.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #111111;
+  --color-graphite: #303030;
+  --color-silver: #a4a6aa;
+  --color-light: #e4e5e9;
+  --color-paper: #ffffff;
+
+  --font-display: 'Bebas Neue', 'Oswald', 'Arial Narrow', sans-serif;
+  --font-sans: 'Manrope Variable', 'Manrope', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ---------- section themes: the page background cross-fades between them ---------- */
+:root {
+  --bg: #e4e5e9;
+  --fg: #111111;
+  --mute: #303030;
+  --line: rgba(17, 17, 17, 0.16);
+  --pad: clamp(20px, 4vw, 64px);
+  color-scheme: light;
+}
+
+html {
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+}
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+::selection {
+  background: #111111;
+  color: #ffffff;
+}
+:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: 4px;
+}
+@layer base {
+img {
+  display: block;
+  max-width: 100%;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+}
+
+@layer components {
+/* ---------- type helpers ---------- */
+.display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 0.86;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+}
+:lang(uk) .display {
+  letter-spacing: -0.01em;
+}
+.mono {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.outline-text {
+  color: transparent;
+  -webkit-text-stroke: 1px var(--stroke, var(--fg));
+}
+.hairline {
+  border-color: var(--line);
+}
+.muted {
+  color: var(--mute);
+}
+.wrap {
+  padding-inline: var(--pad);
+}
+
+/* Editable placeholder text from the content files */
+.ph {
+  text-decoration: underline dashed;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.28em;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  opacity: 0.72;
+}
+
+/* ---------- split text masks ---------- */
+.line-mask {
+  overflow: clip;
+  padding-bottom: 0.06em;
+  margin-bottom: -0.06em;
+}
+
+/* ---------- buttons ---------- */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  height: 54px;
+  padding: 0 28px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  overflow: hidden;
+  isolation: isolate;
+  transition: color 0.5s var(--ease-expo);
+}
+.btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: currentColor;
+  transform: translateY(101%);
+  transition: transform 0.6s var(--ease-expo);
+}
+.btn > span {
+  transition: color 0.5s var(--ease-expo);
+}
+.btn:hover::before,
+.btn:focus-visible::before {
+  transform: none;
+}
+.btn:hover > span,
+.btn:focus-visible > span {
+  color: var(--btn-hover-fg, #ffffff);
+}
+.btn--solid {
+  background: var(--fg);
+  border-color: var(--fg);
+}
+.btn--solid > span {
+  color: var(--bg);
+}
+
+.link-line {
+  background: linear-gradient(currentColor, currentColor) left bottom / 0 1px no-repeat;
+  transition: background-size 0.6s var(--ease-expo);
+}
+.link-line:hover,
+.link-line:focus-visible {
+  background-size: 100% 1px;
+}
+
+/* ---------- custom cursor ---------- */
+.cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 200;
+  pointer-events: none;
+  mix-blend-mode: difference;
+  color: #fff;
+}
+.cursor__dot {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 50%;
+  background: #fff;
+}
+.cursor__ring {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  margin: -20px 0 0 -20px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  display: grid;
+  place-items: center;
+  transition:
+    width 0.45s var(--ease-expo),
+    height 0.45s var(--ease-expo),
+    margin 0.45s var(--ease-expo),
+    background-color 0.45s var(--ease-expo);
+}
+.cursor.is-link .cursor__ring {
+  width: 64px;
+  height: 64px;
+  margin: -32px 0 0 -32px;
+}
+.cursor.is-label .cursor__ring {
+  width: 96px;
+  height: 96px;
+  margin: -48px 0 0 -48px;
+  background: #fff;
+}
+.cursor__label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #000;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.cursor.is-label .cursor__label {
+  opacity: 1;
+}
+@media (hover: hover) and (pointer: fine) {
+  html.has-cursor,
+  html.has-cursor a,
+  html.has-cursor button {
+    cursor: none;
+  }
+}
+
+/* ---------- hero ---------- */
+.hero-studio {
+  background:
+    radial-gradient(70% 60% at 50% 38%, #ffffff 0%, rgba(255, 255, 255, 0) 70%),
+    linear-gradient(180deg, #eef0f2 0%, #e4e5e9 58%, #d9dbdf 78%, #e2e3e7 100%);
+}
+.hero-floor-shine {
+  background: radial-gradient(50% 100% at 50% 0%, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0) 70%);
+}
+.hero-word {
+  white-space: nowrap;
+  transform-origin: 50% 0;
+}
+.reflection {
+  transform: scaleY(-1);
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.35), transparent 38%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.35), transparent 38%);
+  filter: blur(1.5px);
+}
+
+/* ---------- device mockups ---------- */
+.laptop {
+  --r: 14px;
+}
+.laptop__lid {
+  border-radius: var(--r) var(--r) 4px 4px;
+  background: #111111;
+  padding: 2.2% 2.2% 3.2%;
+  box-shadow:
+    0 0 0 1px #303030 inset,
+    0 50px 90px -40px rgba(0, 0, 0, 0.55);
+}
+.laptop__screen {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #303030;
+  border-radius: 3px;
+}
+.laptop__base {
+  height: clamp(10px, 1.4vw, 18px);
+  margin: 0 -6.5%;
+  background: linear-gradient(180deg, #d6d7db 0%, #a4a6aa 70%, #7e8084 100%);
+  border-radius: 0 0 18px 18px / 0 0 100% 100%;
+  position: relative;
+}
+.laptop__base::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 16%;
+  height: 40%;
+  transform: translateX(-50%);
+  background: #8e9094;
+  border-radius: 0 0 8px 8px;
+}
+.phone {
+  border-radius: 34px;
+  background: #111111;
+  padding: 9px;
+  box-shadow:
+    0 0 0 1px #303030 inset,
+    0 40px 70px -30px rgba(0, 0, 0, 0.6);
+}
+.phone__screen {
+  position: relative;
+  aspect-ratio: 390 / 844;
+  overflow: hidden;
+  border-radius: 26px;
+  background: #303030;
+}
+.phone__screen::after {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  width: 30%;
+  height: 18px;
+  transform: translateX(-50%);
+  background: #111111;
+  border-radius: 20px;
+}
+.shot {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition:
+    opacity 0.8s var(--ease-expo),
+    transform 0.8s var(--ease-expo);
+}
+
+}
+/* ---------- reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes scroll-line {
+  0% {
+    transform: scaleY(0);
+    transform-origin: top;
+  }
+  45% {
+    transform: scaleY(1);
+    transform-origin: top;
+  }
+  55% {
+    transform: scaleY(1);
+    transform-origin: bottom;
+  }
+  100% {
+    transform: scaleY(0);
+    transform-origin: bottom;
+  }
+}
+.scroll-line {
+  animation: scroll-line 2.2s var(--ease-expo) infinite;
+}

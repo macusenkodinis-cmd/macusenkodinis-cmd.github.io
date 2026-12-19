@@ -1,0 +1,449 @@
+{
+  "_help": "Selected Works. Each project = one object. Texts: en / uk / ru / pl (missing language falls back to en). Images live in public/projects/<id>/. status: live | launch | prototype | concept | development. url: \"\" if there is no public link.",
+  "projects": [
+    {
+      "id": "veltex",
+      "name": "VELTEX",
+      "fullName": "VELTEX Manufacturing",
+      "theme": "light",
+      "category": {
+        "en": "Corporate website · B2B catalogue",
+        "uk": "Корпоративний сайт · B2B-каталог",
+        "ru": "Корпоративный сайт · B2B-каталог",
+        "pl": "Strona firmowa · katalog B2B"
+      },
+      "sector": {
+        "en": "Manufacturing · Ukraine",
+        "uk": "Виробництво · Україна",
+        "ru": "Производство · Украина",
+        "pl": "Produkcja · Ukraina"
+      },
+      "summary": {
+        "en": "Website for a Ukrainian manufacturer of wet wipes, wet toilet paper and cleaning wipes. It speaks to two audiences at once: buyers of the company's own brands and businesses looking for private-label production.",
+        "uk": "Сайт українського виробника вологих серветок, вологого туалетного паперу та серветок для прибирання. Він працює одразу на дві аудиторії: покупців власних брендів компанії та бізнес, якому потрібне виробництво під власною торговою маркою.",
+        "ru": "Сайт украинского производителя влажных салфеток, влажной туалетной бумаги и салфеток для уборки. Он работает сразу на две аудитории: покупателей собственных брендов компании и бизнес, которому нужно производство под собственной торговой маркой.",
+        "pl": "Strona ukraińskiego producenta chusteczek nawilżanych, nawilżanego papieru toaletowego i chusteczek do sprzątania. Mówi jednocześnie do dwóch grup: kupujących marki własne firmy oraz firm szukających produkcji pod własną marką (private label)."
+      },
+      "task": {
+        "en": "Earn the trust of wholesale buyers and retail chains, show the scale of production and the breadth of the range, and give B2B clients a clear path to a private-label request.",
+        "uk": "Викликати довіру в оптових покупців і торговельних мереж, показати масштаб виробництва та широту асортименту, дати B2B-клієнтам зрозумілий шлях до заявки на private label.",
+        "ru": "Вызвать доверие у оптовых покупателей и торговых сетей, показать масштаб производства и широту ассортимента, дать B2B-клиентам понятный путь к заявке на private label.",
+        "pl": "Zbudować zaufanie hurtowników i sieci handlowych, pokazać skalę produkcji i szerokość asortymentu oraz dać klientom B2B jasną ścieżkę do zapytania o private label."
+      },
+      "solutions": [
+        {
+          "en": "Product catalogue with brand filters, category and product pages",
+          "uk": "Каталог продукції з фільтром за брендами, сторінки категорій і товарів",
+          "ru": "Каталог продукции с фильтром по брендам, страницы категорий и товаров",
+          "pl": "Katalog produktów z filtrem marek, strony kategorii i produktów"
+        },
+        {
+          "en": "Private-label section: a step-by-step path from idea to finished product",
+          "uk": "Розділ private label: покроковий шлях від ідеї до готового продукту",
+          "ru": "Раздел private label: пошаговый путь от идеи до готового продукта",
+          "pl": "Sekcja private label: ścieżka krok po kroku od pomysłu do gotowego produktu"
+        },
+        {
+          "en": "Certificates and real photos of the production halls and lines",
+          "uk": "Сертифікати та реальні фото виробничих цехів і ліній",
+          "ru": "Сертификаты и реальные фото производственных цехов и линий",
+          "pl": "Certyfikaty i prawdziwe zdjęcia hal i linii produkcyjnych"
+        },
+        {
+          "en": "Own admin panel: products, categories, brands, pages, media, SEO and user roles",
+          "uk": "Власна адмін-панель: товари, категорії, бренди, сторінки, медіа, SEO та ролі користувачів",
+          "ru": "Собственная админ-панель: товары, категории, бренды, страницы, медиа, SEO и роли пользователей",
+          "pl": "Własny panel administracyjny: produkty, kategorie, marki, strony, media, SEO i role użytkowników"
+        },
+        {
+          "en": "Request form connected to Google Sheets, quick-contact bar on mobile",
+          "uk": "Форма заявки з передачею в Google Таблиці, панель швидкого зв'язку на телефоні",
+          "ru": "Форма заявки с передачей в Google Таблицы, панель быстрой связи на телефоне",
+          "pl": "Formularz zapytania połączony z Google Sheets, pasek szybkiego kontaktu na telefonie"
+        },
+        {
+          "en": "301 redirects from the old WordPress addresses to keep search traffic",
+          "uk": "301-переадресації зі старих адрес WordPress, щоб зберегти пошуковий трафік",
+          "ru": "301-редиректы со старых адресов WordPress, чтобы сохранить поисковый трафик",
+          "pl": "Przekierowania 301 ze starych adresów WordPress, aby zachować ruch z wyszukiwarek"
+        }
+      ],
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Supabase",
+        "Google Apps Script",
+        "Netlify"
+      ],
+      "status": "launch",
+      "url": "https://veltexm.netlify.app/",
+      "urlLabel": "veltexm.netlify.app",
+      "shots": {
+        "desktop": [
+          {
+            "src": "projects/veltex/desktop-1.webp",
+            "alt": {
+              "en": "VELTEX home page",
+              "uk": "Головна сторінка VELTEX",
+              "ru": "Главная страница VELTEX",
+              "pl": "Strona główna VELTEX"
+            }
+          },
+          {
+            "src": "projects/veltex/desktop-2.webp",
+            "alt": {
+              "en": "Product categories and production",
+              "uk": "Категорії продукції та виробництво",
+              "ru": "Категории продукции и производство",
+              "pl": "Kategorie produktów i produkcja"
+            }
+          },
+          {
+            "src": "projects/veltex/desktop-3.webp",
+            "alt": {
+              "en": "Materials and own brands",
+              "uk": "Матеріали та власні бренди",
+              "ru": "Материалы и собственные бренды",
+              "pl": "Materiały i marki własne"
+            }
+          },
+          {
+            "src": "projects/veltex/desktop-4.webp",
+            "alt": {
+              "en": "Product catalogue",
+              "uk": "Каталог продукції",
+              "ru": "Каталог продукции",
+              "pl": "Katalog produktów"
+            }
+          }
+        ],
+        "mobile": [
+          {
+            "src": "projects/veltex/mobile-1.webp",
+            "alt": {
+              "en": "VELTEX on a phone — home",
+              "uk": "VELTEX на телефоні — головна",
+              "ru": "VELTEX на телефоне — главная",
+              "pl": "VELTEX na telefonie — strona główna"
+            }
+          },
+          {
+            "src": "projects/veltex/mobile-2.webp",
+            "alt": {
+              "en": "VELTEX on a phone — categories",
+              "uk": "VELTEX на телефоні — категорії",
+              "ru": "VELTEX на телефоне — категории",
+              "pl": "VELTEX na telefonie — kategorie"
+            }
+          },
+          {
+            "src": "projects/veltex/mobile-3.webp",
+            "alt": {
+              "en": "VELTEX on a phone — private label",
+              "uk": "VELTEX на телефоні — private label",
+              "ru": "VELTEX на телефоне — private label",
+              "pl": "VELTEX na telefonie — private label"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "dark-studio",
+      "name": "DARK STUDIO",
+      "fullName": "DARK STUDIO Detailing",
+      "theme": "dark",
+      "category": {
+        "en": "Landing page · scroll film",
+        "uk": "Лендинг · scroll-фільм",
+        "ru": "Лендинг · scroll-фильм",
+        "pl": "Landing page · film sterowany scrollem"
+      },
+      "sector": {
+        "en": "Detailing & car protection · Poznań",
+        "uk": "Детейлінг і захист авто · Познань",
+        "ru": "Детейлинг и защита авто · Познань",
+        "pl": "Detailing i ochrona aut · Poznań"
+      },
+      "summary": {
+        "en": "Premium website for a detailing and car-protection studio. The first screen is one continuous film of a car that the visitor scrolls through like a car-brand commercial.",
+        "uk": "Преміальний сайт студії детейлінгу та захисту авто. Перший екран — один безперервний фільм про автомобіль, який відвідувач «прокручує», як рекламу автобренду.",
+        "ru": "Премиальный сайт студии детейлинга и защиты авто. Первый экран — один непрерывный фильм об автомобиле, который посетитель «прокручивает», как рекламу автобренда.",
+        "pl": "Premium strona studia detailingu i ochrony aut. Pierwszy ekran to jeden ciągły film o samochodzie, który odwiedzający „przewija” jak reklamę marki motoryzacyjnej."
+      },
+      "task": {
+        "en": "Show the studio's premium level from the very first screen and lead the visitor to booking a service.",
+        "uk": "Показати преміальний рівень студії з першого екрана та привести відвідувача до запису на послугу.",
+        "ru": "Показать премиальный уровень студии с первого экрана и привести посетителя к записи на услугу.",
+        "pl": "Pokazać premium poziom studia od pierwszego ekranu i doprowadzić odwiedzającego do rezerwacji usługi."
+      },
+      "solutions": [
+        {
+          "en": "Film synced to scroll frame by frame, with captions that change scene by scene",
+          "uk": "Відео, кадр за кадром пов'язане з прокручуванням, і підписи, що змінюються від сцени до сцени",
+          "ru": "Видео, кадр за кадром связанное с прокруткой, и подписи, которые меняются от сцены к сцене",
+          "pl": "Film zsynchronizowany ze scrollem klatka po klatce, z podpisami zmieniającymi się scena po scenie"
+        },
+        {
+          "en": "Separate mobile cut: on phones the film is re-framed to a square",
+          "uk": "Окрема мобільна версія: на телефоні фільм перебудовується у квадрат",
+          "ru": "Отдельная мобильная версия: на телефоне фильм перестраивается в квадрат",
+          "pl": "Osobna wersja mobilna: na telefonie film zmienia kadr na kwadrat"
+        },
+        {
+          "en": "Services: detailing, paint correction, PPF film, protective coatings",
+          "uk": "Послуги: детейлінг, корекція лаку, плівка PPF, захисні покриття",
+          "ru": "Услуги: детейлинг, коррекция лака, плёнка PPF, защитные покрытия",
+          "pl": "Usługi: detailing, korekta lakieru, folia PPF, powłoki ochronne"
+        },
+        {
+          "en": "Portfolio, before/after and booking-request sections",
+          "uk": "Розділи портфоліо, «до і після» та заявки на запис",
+          "ru": "Разделы портфолио, «до и после» и заявки на запись",
+          "pl": "Sekcje portfolio, „przed i po” oraz formularz rezerwacji"
+        },
+        {
+          "en": "Three interface languages: Polish, Ukrainian, Russian",
+          "uk": "Три мови інтерфейсу: польська, українська, російська",
+          "ru": "Три языка интерфейса: польский, украинский, русский",
+          "pl": "Trzy języki interfejsu: polski, ukraiński, rosyjski"
+        },
+        {
+          "en": "Studio logo, favicons and phone icon; the booking button is always at hand on mobile",
+          "uk": "Логотип студії, фавікони та іконка для телефона; кнопка запису завжди під рукою на мобільному",
+          "ru": "Логотип студии, фавиконы и иконка для телефона; кнопка записи всегда под рукой на мобильном",
+          "pl": "Logo studia, favikony i ikona na telefon; przycisk rezerwacji zawsze pod ręką na telefonie"
+        }
+      ],
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "GSAP",
+        "ScrollTrigger",
+        "Lenis",
+        "HTML5 Video"
+      ],
+      "status": "prototype",
+      "url": "",
+      "urlLabel": "",
+      "shots": {
+        "desktop": [
+          {
+            "src": "projects/dark-studio/desktop-1.webp",
+            "alt": {
+              "en": "DARK STUDIO — first scene of the scroll film",
+              "uk": "DARK STUDIO — перша сцена scroll-фільму",
+              "ru": "DARK STUDIO — первая сцена scroll-фильма",
+              "pl": "DARK STUDIO — pierwsza scena filmu"
+            }
+          },
+          {
+            "src": "projects/dark-studio/desktop-2.webp",
+            "alt": {
+              "en": "Final scene and services",
+              "uk": "Фінальна сцена та послуги",
+              "ru": "Финальная сцена и услуги",
+              "pl": "Scena końcowa i usługi"
+            }
+          },
+          {
+            "src": "projects/dark-studio/desktop-3.webp",
+            "alt": {
+              "en": "Campaign portfolio",
+              "uk": "Портфоліо кампанії",
+              "ru": "Портфолио кампании",
+              "pl": "Portfolio kampanii"
+            }
+          },
+          {
+            "src": "projects/dark-studio/desktop-4.webp",
+            "alt": {
+              "en": "Why DARK STUDIO",
+              "uk": "Чому DARK STUDIO",
+              "ru": "Почему DARK STUDIO",
+              "pl": "Dlaczego DARK STUDIO"
+            }
+          }
+        ],
+        "mobile": [
+          {
+            "src": "projects/dark-studio/mobile-1.webp",
+            "alt": {
+              "en": "DARK STUDIO on a phone — scene 01",
+              "uk": "DARK STUDIO на телефоні — сцена 01",
+              "ru": "DARK STUDIO на телефоне — сцена 01",
+              "pl": "DARK STUDIO na telefonie — scena 01"
+            }
+          },
+          {
+            "src": "projects/dark-studio/mobile-2.webp",
+            "alt": {
+              "en": "DARK STUDIO on a phone — scene 05",
+              "uk": "DARK STUDIO на телефоні — сцена 05",
+              "ru": "DARK STUDIO на телефоне — сцена 05",
+              "pl": "DARK STUDIO na telefonie — scena 05"
+            }
+          },
+          {
+            "src": "projects/dark-studio/mobile-3.webp",
+            "alt": {
+              "en": "DARK STUDIO on a phone — portfolio",
+              "uk": "DARK STUDIO на телефоні — портфоліо",
+              "ru": "DARK STUDIO на телефоне — портфолио",
+              "pl": "DARK STUDIO na telefonie — portfolio"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "estilo",
+      "name": "ESTILO",
+      "fullName": "ESTILO — redesign concept",
+      "theme": "light",
+      "category": {
+        "en": "E-commerce redesign concept",
+        "uk": "Концепція редизайну інтернет-магазину",
+        "ru": "Концепция редизайна интернет-магазина",
+        "pl": "Koncepcja redesignu sklepu internetowego"
+      },
+      "sector": {
+        "en": "Women's fashion · Ukraine",
+        "uk": "Жіночий одяг · Україна",
+        "ru": "Женская одежда · Украина",
+        "pl": "Moda damska · Ukraina"
+      },
+      "summary": {
+        "en": "Redesign concept for the online store of ESTILO, a Ukrainian women's clothing brand with its own production. A quiet-luxury, editorial direction presented to the brand owners.",
+        "uk": "Концепція редизайну інтернет-магазину ESTILO — українського бренду жіночого одягу з власним виробництвом. Напрям quiet luxury та editorial, підготовлений для власників бренду.",
+        "ru": "Концепция редизайна интернет-магазина ESTILO — украинского бренда женской одежды с собственным производством. Направление quiet luxury и editorial, подготовленное для владельцев бренда.",
+        "pl": "Koncepcja redesignu sklepu internetowego ESTILO — ukraińskiej marki odzieży damskiej z własną produkcją. Kierunek quiet luxury i editorial przygotowany dla właścicieli marki."
+      },
+      "task": {
+        "en": "Strengthen the brand's visual identity, build a premium perception, improve the shopping experience and make choosing products simpler.",
+        "uk": "Посилити візуальну ідентичність бренду, сформувати преміальне сприйняття, покращити користувацький досвід і спростити вибір товарів.",
+        "ru": "Усилить визуальную идентичность бренда, сформировать премиальное восприятие, улучшить пользовательский опыт и упростить выбор товаров.",
+        "pl": "Wzmocnić tożsamość wizualną marki, zbudować wrażenie premium, poprawić doświadczenie zakupowe i uprościć wybór produktów."
+      },
+      "solutions": [
+        {
+          "en": "Layered first screen: the ESTILO wordmark in filled and outline letters, with the model cut out and placed between them",
+          "uk": "Багатошаровий перший екран: напис ESTILO заливними й контурними літерами, вирізана модель між ними",
+          "ru": "Многослойный первый экран: надпись ESTILO заливными и контурными буквами, вырезанная модель между ними",
+          "pl": "Wielowarstwowy pierwszy ekran: napis ESTILO z liter wypełnionych i konturowych, wycięta modelka pomiędzy nimi"
+        },
+        {
+          "en": "Transparent navigation over the photo that turns solid on scroll",
+          "uk": "Прозора навігація поверх фото, яка стає білою під час прокручування",
+          "ru": "Прозрачная навигация поверх фото, которая становится белой при прокрутке",
+          "pl": "Przezroczysta nawigacja na zdjęciu, która przy scrollu staje się pełna"
+        },
+        {
+          "en": "Type system: Cormorant Garamond for headings, Manrope for text",
+          "uk": "Типографіка: Cormorant Garamond для заголовків, Manrope для тексту",
+          "ru": "Типографика: Cormorant Garamond для заголовков, Manrope для текста",
+          "pl": "Typografia: Cormorant Garamond w nagłówkach, Manrope w tekście"
+        },
+        {
+          "en": "Black-and-white photography for atmosphere, true colour for the catalogue",
+          "uk": "Чорно-білі фото для атмосфери, справжній колір для каталогу",
+          "ru": "Чёрно-белые фото для атмосферы, настоящий цвет для каталога",
+          "pl": "Czarno-białe zdjęcia dla klimatu, prawdziwe kolory w katalogu"
+        },
+        {
+          "en": "Category grid, product cards with price, colours, sizes and quick view, lookbook",
+          "uk": "Сітка категорій, картки товарів із ціною, кольорами, розмірами та швидким переглядом, lookbook",
+          "ru": "Сетка категорий, карточки товаров с ценой, цветами, размерами и быстрым просмотром, lookbook",
+          "pl": "Siatka kategorii, karty produktów z ceną, kolorami, rozmiarami i szybkim podglądem, lookbook"
+        },
+        {
+          "en": "Mobile version with a full-screen menu and a two-column catalogue",
+          "uk": "Мобільна версія з повноекранним меню та каталогом у дві колонки",
+          "ru": "Мобильная версия с полноэкранным меню и каталогом в две колонки",
+          "pl": "Wersja mobilna z pełnoekranowym menu i katalogiem w dwóch kolumnach"
+        }
+      ],
+      "tech": [
+        "React",
+        "Framer Motion",
+        "CSS",
+        "UI/UX design"
+      ],
+      "status": "concept",
+      "url": "",
+      "urlLabel": "",
+      "before": {
+        "src": "projects/estilo/before.webp",
+        "after": "projects/estilo/desktop-1.webp",
+        "label": {
+          "en": "Current site vs. new concept",
+          "uk": "Чинний сайт і нова концепція",
+          "ru": "Текущий сайт и новая концепция",
+          "pl": "Obecna strona i nowa koncepcja"
+        }
+      },
+      "shots": {
+        "desktop": [
+          {
+            "src": "projects/estilo/desktop-1.webp",
+            "alt": {
+              "en": "ESTILO concept — first screen",
+              "uk": "Концепція ESTILO — перший екран",
+              "ru": "Концепция ESTILO — первый экран",
+              "pl": "Koncepcja ESTILO — pierwszy ekran"
+            }
+          },
+          {
+            "src": "projects/estilo/desktop-2.webp",
+            "alt": {
+              "en": "Categories",
+              "uk": "Категорії",
+              "ru": "Категории",
+              "pl": "Kategorie"
+            }
+          },
+          {
+            "src": "projects/estilo/desktop-3.webp",
+            "alt": {
+              "en": "New arrivals",
+              "uk": "Новинки",
+              "ru": "Новинки",
+              "pl": "Nowości"
+            }
+          }
+        ],
+        "mobile": [
+          {
+            "src": "projects/estilo/mobile-1.webp",
+            "alt": {
+              "en": "ESTILO on a phone — home",
+              "uk": "ESTILO на телефоні — головна",
+              "ru": "ESTILO на телефоне — главная",
+              "pl": "ESTILO na telefonie — strona główna"
+            }
+          },
+          {
+            "src": "projects/estilo/mobile-2.webp",
+            "alt": {
+              "en": "ESTILO on a phone — categories",
+              "uk": "ESTILO на телефоні — категорії",
+              "ru": "ESTILO на телефоне — категории",
+              "pl": "ESTILO na telefonie — kategorie"
+            }
+          },
+          {
+            "src": "projects/estilo/mobile-3.webp",
+            "alt": {
+              "en": "ESTILO on a phone — catalogue",
+              "uk": "ESTILO на телефоні — каталог",
+              "ru": "ESTILO на телефоне — каталог",
+              "pl": "ESTILO na telefonie — katalog"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "_help": "Road to $10,000 — total income from building websites (not a bank balance). Add each new payment to 'entries'. For a non-USD payment write amount + currency + rate (PLN per 1 USD) + rateDate + rateSource; 'usd' is the converted amount. Percent and remaining are calculated on the site. Change 'updated' when you edit the file.",
+  "goal": 10000,
+  "currency": "USD",
+  "updated": "2026-12-19",
+  "entries": [
+    {
+      "project": "VELTEX",
+      "amount": 1000,
+      "currency": "PLN",
+      "rate": 4.1458,
+      "rateDate": "2026-12-18",
+      "rateSource": "NBP, table A 246/A/NBP/2026 (mid rate USD)",
+      "convertedOn": "2026-12-19",
+      "usd": 241.21
+    }
+  ]
+}

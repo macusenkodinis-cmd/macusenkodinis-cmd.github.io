@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "title": "Denys Machushenko — niezależny web designer",
+    "description": "Denys Machushenko, niezależny web designer: strony od pierwszego pomysłu do startu — design, development i animacje."
+  },
+  "nav": {
+    "work": "Prace",
+    "about": "O mnie",
+    "services": "Usługi",
+    "journey": "Droga",
+    "goals": "Cele",
+    "road": "$10K",
+    "contact": "Kontakt",
+    "menu": "Menu",
+    "close": "Zamknij",
+    "skip": "Przejdź do treści"
+  },
+  "preloader": { "label": "Portfolio — ładowanie" },
+  "hero": {
+    "role": "Niezależny web designer",
+    "tagline": "Tworzę strony, które chce się oglądać, a nie od razu zamykać.",
+    "discipline": "Web design. Development. Od pierwszego pomysłu do startu.",
+    "edition": "Portfolio — 2026",
+    "issue": "Wydanie 01",
+    "based": "Mieszkam w Europie",
+    "available": "Pracuję z całym światem",
+    "cta": "Porozmawiajmy",
+    "scroll": "Przewiń dalej",
+    "photoNote": "Tu będzie zdjęcie"
+  },
+  "about": {
+    "eyebrow": "O mnie",
+    "title": "Za tą stroną stoi człowiek",
+    "approach": "Moje podejście",
+    "principles": "Moje zasady",
+    "photo": "Zdjęcie"
+  },
+  "works": {
+    "eyebrow": "Wybrane prace",
+    "title": "Wybrane prace",
+    "intro": "Strony przeprowadzone od pierwszego szkicu do ostatniego piksela. Prawdziwe ekrany, prawdziwe projekty.",
+    "task": "Zadanie",
+    "solution": "Co zostało zrobione",
+    "tech": "Technologie",
+    "status": "Status",
+    "link": "Strona",
+    "visit": "Otwórz stronę",
+    "noLink": "Jeszcze nieopublikowana",
+    "desktop": "Komputer",
+    "mobile": "Telefon",
+    "before": "Przed",
+    "after": "Po",
+    "drag": "Przeciągnij, aby porównać",
+    "view": "Zobacz",
+    "prev": "Poprzedni ekran",
+    "next": "Następny ekran",
+    "statuses": {
+      "live": "Działa",
+      "launch": "Etap ostatecznego startu",
+      "prototype": "Działający prototyp",
+      "concept": "Koncepcja",
+      "development": "W trakcie tworzenia"
+    }
+  },
+  "services": {
+    "eyebrow": "Czym się zajmuję",
+    "title": "Usługi",
+    "lead": "Jestem otwarty na nowe projekty i chętnie biorę zadania różnej skali.",
+    "cta": "Porozmawiajmy"
+  },
+  "journey": {
+    "eyebrow": "Oś czasu",
+    "title": "Moja droga",
+    "next": "Następny rozdział — w toku",
+    "types": {
+      "start": "Początek",
+      "project": "Projekt",
+      "skill": "Umiejętność",
+      "achievement": "Osiągnięcie",
+      "milestone": "Etap"
+    }
+  },
+  "goals": {
+    "eyebrow": "Co dalej",
+    "title": "Moje cele",
+    "now": "Teraz",
+    "next": "Dalej",
+    "later": "Później",
+    "done": "Zrobione"
+  },
+  "road": {
+    "eyebrow": "Publiczne wyzwanie",
+    "title": "Droga do",
+    "headline": "Jeden cel. Jeden rok.",
+    "story": [
+      "Postawiłem sobie cel: w ciągu roku zarobić swoje pierwsze 10 000 dolarów wyłącznie na tworzeniu stron.",
+      "Może to ambitne jak na kogoś, kto dopiero zaczyna. Ale właśnie dlatego chcę spróbować.",
+      "Postanowiłem, że ta droga będzie publiczna. Cel postawiony tylko dla siebie łatwo odłożyć albo o nim zapomnieć. Kiedy inni mogą śledzić twoje postępy, pojawia się dodatkowa motywacja, żeby iść dalej.",
+      "Tutaj będę pokazywał prawdziwe postępy, aktualizował zarobioną kwotę i dzielił się wynikami."
+    ],
+    "notDonation": "To nie jest zbiórka. To mój osobisty eksperyment, zawodowe wyzwanie i okazja, by zobaczyć, co uda mi się osiągnąć w rok.",
+    "closing": "Zobaczmy, jak daleko zajdę.",
+    "goal": "Cel",
+    "saved": "Zarobione",
+    "progress": "Postęp",
+    "remaining": "Zostało",
+    "updated": "Aktualizacja",
+    "note": "Łączny przychód z tworzenia stron, a nie stan konta. Aktualizuję ręcznie.",
+    "log": "Dziennik przychodów",
+    "rate": "kurs"
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "line1": "Stwórzmy",
+    "line2": "coś",
+    "line3": "ciekawego.",
+    "lead": "Masz pomysł, firmę albo stronę, którą od dawna chcesz zmienić? Opowiedz mi o tym.",
+    "lead2": "Lubię poznawać nowych ludzi, omawiać projekty i wspólnie szukać rozwiązań.",
+    "open": "Otwarty na nowe projekty i współpracę",
+    "discuss": "Omów projekt",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "email": "E-mail",
+    "languages": "Języki",
+    "languagesValue": "Ukraiński, rosyjski · polski — poziom komunikatywny",
+    "top": "Do góry",
+    "rights": "Wszelkie prawa zastrzeżone."
+  },
+  "lang": { "label": "Język" }
+}
