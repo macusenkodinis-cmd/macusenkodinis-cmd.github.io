@@ -12,7 +12,7 @@ export default function Contact() {
   const instaReady = !!insta.url && !isPlaceholder(insta.url);
   const year = new Date().getFullYear();
 
-  const lineCls = 'display text-[clamp(64px,14vw,280px)] leading-[0.84]';
+  const lineCls = 'display text-[clamp(64px,14vw,280px)] leading-[0.84] [:lang(ru)_&]:leading-[0.98] [:lang(uk)_&]:leading-[0.98]';
 
   return (
     <section id="contact" data-theme="paper" className="relative pt-[clamp(96px,12vw,180px)]">

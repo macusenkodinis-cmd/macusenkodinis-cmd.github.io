@@ -1,6 +1,24 @@
 @import '@fontsource/bebas-neue/400.css';
-/* Bebas Neue has no Cyrillic — Oswald steps in only for Cyrillic glyphs (Ukrainian headings) */
-@import '@fontsource/oswald/500.css';
+/* Bebas Neue has no Cyrillic — Oswald steps in only for Cyrillic glyphs (UA/RU headings).
+   Oswald caps are ~16% taller than Bebas, so size-adjust brings them to the same cap height. */
+@font-face {
+  font-family: 'Oswald Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  size-adjust: 86%;
+  src: url('../node_modules/@fontsource/oswald/files/oswald-cyrillic-500-normal.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Oswald Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  size-adjust: 86%;
+  src: url('../node_modules/@fontsource/oswald/files/oswald-cyrillic-ext-500-normal.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
 @import '@fontsource-variable/manrope/index.css';
 @import '@fontsource/ibm-plex-mono/400.css';
 @import '@fontsource/ibm-plex-mono/500.css';
@@ -13,7 +31,7 @@
   --color-light: #e4e5e9;
   --color-paper: #ffffff;
 
-  --font-display: 'Bebas Neue', 'Oswald', 'Arial Narrow', sans-serif;
+  --font-display: 'Bebas Neue', 'Oswald Display', 'Arial Narrow', sans-serif;
   --font-sans: 'Manrope Variable', 'Manrope', system-ui, sans-serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
 
@@ -89,8 +107,11 @@ button {
   letter-spacing: 0.005em;
   text-transform: uppercase;
 }
-:lang(uk) .display {
+/* Cyrillic: a bit more air between lines for Д Ц Щ descenders and Й Ё marks */
+:lang(uk) .display,
+:lang(ru) .display {
   letter-spacing: -0.01em;
+  line-height: 0.96;
 }
 .mono {
   font-family: var(--font-mono);
@@ -307,31 +328,139 @@ button {
   background: #8e9094;
   border-radius: 0 0 8px 8px;
 }
+/* Smartphone: every size is in cqw (percent of the phone's width), so it scales as one object. */
+.phone-cq {
+  container-type: inline-size;
+}
 .phone {
-  border-radius: 34px;
-  background: #111111;
-  padding: 9px;
+  position: relative;
+  padding: 1.4cqw;
+  border-radius: 17.5cqw;
+  /* brushed titanium frame */
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0) 12%, rgba(255, 255, 255, 0) 88%, rgba(255, 255, 255, 0.35)),
+    linear-gradient(90deg, #6f7175 0%, #c9cbcf 6%, #9a9ca0 14%, #8a8c90 50%, #a9abaf 86%, #d4d6da 94%, #6f7175 100%);
   box-shadow:
-    0 0 0 1px #303030 inset,
-    0 40px 70px -30px rgba(0, 0, 0, 0.6);
+    inset 0 0 0 0.35cqw rgba(255, 255, 255, 0.35),
+    inset 0 0 0 0.7cqw rgba(0, 0, 0, 0.25),
+    0 2px 3px rgba(0, 0, 0, 0.25),
+    0 30px 45px -18px rgba(0, 0, 0, 0.55),
+    0 70px 90px -40px rgba(0, 0, 0, 0.45);
+}
+.phone__bezel {
+  padding: 3.4cqw;
+  border-radius: 16.1cqw;
+  background: #050505;
+  box-shadow: inset 0 0 0 0.45cqw #1c1c1e;
 }
 .phone__screen {
   position: relative;
-  aspect-ratio: 390 / 844;
+  aspect-ratio: 393 / 852;
   overflow: hidden;
-  border-radius: 26px;
-  background: #303030;
+  border-radius: 12.8cqw;
+  background: #ffffff;
+  color: #111111;
+  isolation: isolate;
 }
-.phone__screen::after {
-  content: '';
+.phone[data-tone='dark'] .phone__screen {
+  background: #0b0b0b;
+  color: #ffffff;
+}
+/* status bar sits in the safe area above the page, like on a real device */
+.phone__status {
   position: absolute;
-  top: 8px;
+  inset: 0 0 auto;
+  height: 13.6cqw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.4cqw 7.5cqw 0 10.5cqw;
+  z-index: 2;
+}
+.phone__time {
+  font-family: -apple-system, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif;
+  font-size: 4.3cqw;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+.phone__icons {
+  display: flex;
+  align-items: center;
+  gap: 1.5cqw;
+}
+.phone__icons svg {
+  height: 3.1cqw;
+  width: auto;
+}
+.phone__view {
+  position: absolute;
+  inset: 13.6cqw 0 0;
+  overflow: hidden;
+}
+.phone__island {
+  position: absolute;
+  top: 3cqw;
   left: 50%;
-  width: 30%;
-  height: 18px;
+  width: 31.5cqw;
+  height: 9.3cqw;
   transform: translateX(-50%);
-  background: #111111;
-  border-radius: 20px;
+  border-radius: 9cqw;
+  background:
+    radial-gradient(circle at 78% 50%, #1b2a3a 0 1.3cqw, #0a0f16 1.4cqw 2cqw, transparent 2.1cqw),
+    #000000;
+  z-index: 3;
+}
+.phone__home {
+  position: absolute;
+  bottom: 2.2cqw;
+  left: 50%;
+  width: 35cqw;
+  height: 1.35cqw;
+  transform: translateX(-50%);
+  border-radius: 1cqw;
+  background: rgba(17, 17, 17, 0.82);
+  z-index: 3;
+}
+.phone[data-tone='dark'] .phone__home {
+  background: rgba(255, 255, 255, 0.85);
+}
+.phone__glare {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  border-radius: inherit;
+  background: linear-gradient(118deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.05) 22%, rgba(255, 255, 255, 0) 38%);
+  box-shadow: inset 0 0 1.2cqw rgba(0, 0, 0, 0.35);
+}
+.phone__btn {
+  position: absolute;
+  width: 1.1cqw;
+  border-radius: 0.6cqw;
+  background: linear-gradient(90deg, #5d5f63, #b7b9bd 50%, #75777b);
+}
+.phone__btn--action,
+.phone__btn--vol-up,
+.phone__btn--vol-down {
+  left: -0.8cqw;
+}
+.phone__btn--action {
+  top: 17%;
+  height: 5.5%;
+}
+.phone__btn--vol-up {
+  top: 26%;
+  height: 10%;
+}
+.phone__btn--vol-down {
+  top: 38%;
+  height: 10%;
+}
+.phone__btn--power {
+  right: -0.8cqw;
+  top: 29%;
+  height: 15%;
 }
 .shot {
   position: absolute;

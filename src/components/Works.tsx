@@ -93,6 +93,49 @@ function useAutoplay(count: number, ref: React.RefObject<HTMLElement | null>, ms
   return { i, setI, setPaused };
 }
 
+/** Smartphone mockup: metal frame, side buttons, Dynamic Island, status bar, home indicator, glass glare. */
+function Phone({ children, tone }: { children: React.ReactNode; tone: 'light' | 'dark' }) {
+  return (
+    <div className="phone-cq">
+    <div className="phone" data-tone={tone}>
+      <span className="phone__btn phone__btn--action" aria-hidden />
+      <span className="phone__btn phone__btn--vol-up" aria-hidden />
+      <span className="phone__btn phone__btn--vol-down" aria-hidden />
+      <span className="phone__btn phone__btn--power" aria-hidden />
+      <div className="phone__bezel">
+        <div className="phone__screen">
+          <div className="phone__status" aria-hidden>
+            <span className="phone__time">9:41</span>
+            <span className="phone__icons">
+              <svg viewBox="0 0 18 12" fill="currentColor">
+                <rect x="0" y="8" width="3" height="4" rx="0.8" />
+                <rect x="5" y="5.5" width="3" height="6.5" rx="0.8" />
+                <rect x="10" y="3" width="3" height="9" rx="0.8" />
+                <rect x="15" y="0" width="3" height="12" rx="0.8" />
+              </svg>
+              <svg viewBox="0 0 16 12" fill="currentColor">
+                <path d="M8 2.2c2.6 0 5 1 6.8 2.7l1.2-1.3C13.8 1.4 11 .2 8 .2S2.2 1.4 0 3.6l1.2 1.3C3 3.2 5.4 2.2 8 2.2Z" />
+                <path d="M8 5.6c1.7 0 3.2.6 4.4 1.7l1.2-1.3C12.1 4.6 10.1 3.7 8 3.7S3.9 4.6 2.4 6l1.2 1.3C4.8 6.2 6.3 5.6 8 5.6Z" />
+                <path d="M8 9c.8 0 1.5.3 2 .8L8 12 6 9.8c.5-.5 1.2-.8 2-.8Z" />
+              </svg>
+              <svg viewBox="0 0 27 12" fill="none">
+                <rect x="0.5" y="0.5" width="23" height="11" rx="3.2" stroke="currentColor" opacity="0.4" />
+                <rect x="2" y="2" width="20" height="8" rx="2" fill="currentColor" />
+                <path d="M25 4v4c.8-.3 1.3-1.1 1.3-2S25.8 4.3 25 4Z" fill="currentColor" opacity="0.4" />
+              </svg>
+            </span>
+          </div>
+          <div className="phone__view">{children}</div>
+          <span className="phone__island" aria-hidden />
+          <span className="phone__home" aria-hidden />
+          <span className="phone__glare" aria-hidden />
+        </div>
+      </div>
+    </div>
+    </div>
+  );
+}
+
 function Devices({ p }: { p: Project }) {
   const { t, loc } = useI18n();
   const stage = useRef<HTMLDivElement>(null);
@@ -136,9 +179,7 @@ function Devices({ p }: { p: Project }) {
 
       {p.shots.mobile.length > 0 && (
         <div className="phone-wrap absolute bottom-[2%] right-[2%] w-[24%] min-w-[110px] max-w-[260px] md:right-[4%] md:w-[19%]">
-          <div className="phone">
-            <div className="phone__screen">{shotList(p.shots.mobile, m.i)}</div>
-          </div>
+          <Phone tone={p.theme === 'dark' ? 'dark' : 'light'}>{shotList(p.shots.mobile, m.i)}</Phone>
         </div>
       )}
       </div>
